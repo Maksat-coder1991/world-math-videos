@@ -10,9 +10,10 @@ Goal: grow views/subscribers toward YouTube Partner Program — quality and vari
 - Music: synthesised in code by engine.py (original). Voice: Kokoro (free, local).
 - Facts: verify every number/claim with a web search before scripting. If unsure, cut it.
 - Every video must look and sound different (change voice, music style, colours, structure, hook). YouTube rejects "mass-produced/repetitive" channels.
-- Never upload, publish or change anything on YouTube. Output goes to the owner's Downloads folder; the owner uploads.
+- Only one PRIVATE upload per day via Windsor (see Daily output). Never publish, schedule or change other videos.
 
 ## Daily output (one folder per day)
+GitHub push works (repo Maksat-coder1991/world-math-videos). Windsor free plan = 1 YouTube upload per day: upload the best video as PRIVATE from its raw.githubusercontent.com URL; the rest go to Downloads for manual upload.
 `C:\Users\pc\Downloads\World Math Videos\<YYYY-MM-DD>\`
 - 3 Shorts: 9:16, 30–55 s, file names `Short 1 - <Title>.mp4` …
 - 3 long videos: 16:9, 3–6 min, `Video 1 - <Title>.mp4` … + a 1280x720 thumbnail JPG for each (`Video 1 - thumbnail.jpg`)
